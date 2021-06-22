@@ -27,11 +27,38 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Use Case](https://github.com/100179653/Apps3and4/blob/main/Pictures/Use%20Case%20Diagram%20for%20App03.png)
 
 ### UML: Class Diagram (16 Marks)
-*to be inserted by the student*
+
+![Class Diagram](https://github.com/100179653/Apps3and4/blob/main/Pictures/Class%20Diagram%20for%20app03.png)
+
 ## Testing
+
 ### Example Screen Shots (36 Marks)
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+
+#### Option 1
+
+![Option 1 Screenshot 1] (https://github.com/100179653/Apps3and4/blob/main/Pictures/App03Opt1Scr1.PNG)
+
+#### Option 2
+
+![Option 2 Screenshot 1] (https://github.com/100179653/Apps3and4/blob/main/Pictures/App03Opt2Scr1.PNG)
+
+![Option 2 Screenshot 2] (https://github.com/100179653/Apps3and4/blob/main/Pictures/App03Opt2Scr2.PNG)
+
+#### Option 3
+
+![Option 3 Screenshot 1] (https://github.com/100179653/Apps3and4/blob/main/Pictures/App03Opt3Scr1.PNG)
+
+#### Option 4
+
+![Option 4 Screenshot 1] (https://github.com/100179653/Apps3and4/blob/main/Pictures/App03Opt4Scr1.PNG)
+
+#### Option 5
+
+![Option 5 Screenshot 1] (https://github.com/100179653/Apps3and4/blob/main/Pictures/App03Opt5Scr1.PNG)
+
 ### Results of Unit Testing (44 Marks)
+
+
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
