@@ -27,9 +27,24 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://github.com/100179653/Apps3and4/blob/main/Pictures/App04Class.png)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
-### Black Box Testing
-*NONE*
+[Test 1](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test1)
+
+[Test 2](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test2)
+
+[Test 3](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test3)
+
+[Test 4](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test4)
+
+[Test 5](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test5)
+
+[Test 6](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test6)
+
+[Test 7](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test7)
+
+[Test 8](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test8)
+
+[Test 9](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test9)
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
