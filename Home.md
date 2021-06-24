@@ -6,5 +6,5 @@
 
 ## Replacement Applications
   
-1. [App03: Student Marks]()   
-2. [App04: Social Network]()
+1. [App03: Student Marks](https://github.com/100179653/Apps3and4/wiki/App03:-Student-Grades)   
+2. [App04: Social Network](https://github.com/100179653/Apps3and4/wiki/App04:-Social-Network)
