@@ -33,23 +33,21 @@ The user can:-
 
 [Test 3](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test3)
 
-[Test 4](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test4)
+[Test 4](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test4.PNG)
 
-[Test 5](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test5)
+[Test 5](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test5.PNG)
 
-[Test 6](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test6)
-
-[Test 7](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test7)
+[Test 7](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test7.PNG)
 
 [Test 8](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test8)
 
 [Test 9](https://github.com/100179653/Apps3and4/tree/main/Pictures/App04Test9)
 
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. There should be an option to add a user's name to the comments/likes
+2. There could be an option to be an option to delete all of a user's posts
+3. There could be error handling on a couple of pieces of code
+4. There seems to be an issue if you put a space after a person's name that it does not seem to detect it is the same person
+5. My final improvement would have to have a WebApps version for this app to make it look and function better
 
